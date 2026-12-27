@@ -34,7 +34,15 @@ html:not(.home-js) .home-slide:nth-child(5){animation-delay:23s}
 @keyframes slide-fallback{0%{opacity:0;visibility:visible;z-index:1;pointer-events:auto}3%{opacity:1;visibility:visible;z-index:1}20%{opacity:1;visibility:visible;z-index:1}23%,100%{opacity:0;visibility:hidden;z-index:0;pointer-events:none}}
 html:not(.home-js) .carousel-arrow,html:not(.home-js) .splash-skip{display:none}
 @media(max-width:680px){
- .home-carousel{min-height:calc(100vw * 1500 / 1125);height:calc(100svh - var(--site-header-height) - 46px)}
+ /* Mobile artwork follows the originally approved image ratio; no vertical centering or cropping. */
+ body.home-page{display:block;min-height:0}
+ .home-main{display:block;flex:none}
+ .home-carousel{flex:none;min-height:0;height:auto;aspect-ratio:1125 / 1500}
+ .home-slide img{object-fit:contain;object-position:top center}
+ .splash-screen{display:block;align-items:flex-start;justify-content:flex-start;overflow:hidden}
+ .splash-screen::before{display:none}
+ .splash-screen picture{display:block;height:auto;width:100%}
+ .splash-screen img{display:block;width:100%;height:auto;max-height:100svh;max-height:100dvh;object-fit:contain;object-position:top center}
  .carousel-arrow{width:38px;height:38px;font-size:27px}.carousel-arrow.prev{left:10px}.carousel-arrow.next{right:10px}
  .splash-screen{--home-splash:url("assets/images/home/splash-mobile.webp")}
  .home-footer{font-size:13px}
