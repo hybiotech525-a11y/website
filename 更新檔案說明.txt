@@ -1,0 +1,21 @@
+將本 ZIP 解壓縮後，依原來的資料夾架構覆蓋 GitHub Pages 網站根目錄內同名檔案。assets/css、assets/js 及 assets/images 資料夾請合併，不要刪除原本未變更的圖片。保留既有 CNAME、網域與 GitHub Pages 設定。
+
+此次變更：
+404.html
+README.txt
+about.html
+assets/css/cis-shell.css
+assets/css/home.css
+assets/images/q10-life-seniors.webp
+assets/js/home.js
+assets/js/site.js
+contact.html
+cooperation.html
+index.html
+payment.html
+privacy.html
+product.html
+q10.html
+research.html
+return.html
+spray.html
