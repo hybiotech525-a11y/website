@@ -11,7 +11,7 @@
   if(!splash||!carousel||slides.length!==5||!play||!prev||!next)return; // CSS fallback remains available.
   const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
   root.classList.add('home-js');
-  let current=0,timer=0,paused=false,splashDone=false,holdTimer=0,safetyTimer=0;
+  let current=0,timer=0,paused=false,splashDone=false,holdTimer=0,safetyTimer=0,fadeTimer=0;
   function stop(){clearTimeout(timer);timer=0}
   function schedule(){stop();if(!paused&&splashDone)timer=setTimeout(()=>show(current+1),5000)}
   function show(i){
@@ -21,21 +21,45 @@
    schedule()
   }
   function syncPlay(){play.textContent=paused?'▶':'Ⅱ';play.setAttribute('aria-label',paused?'播放輪播':'暫停輪播');play.setAttribute('aria-pressed',String(paused));schedule()}
+  const image=splash.querySelector('img');
+  const skip=splash.querySelector('button');
+  function clearSplashTimers(){clearTimeout(holdTimer);clearTimeout(safetyTimer);clearTimeout(fadeTimer)}
   function finishSplash(){
    if(splashDone)return;
-   splashDone=true;clearTimeout(holdTimer);clearTimeout(safetyTimer);
+   splashDone=true;clearSplashTimers();
    splash.classList.add('is-leaving');splash.setAttribute('aria-hidden','true');
-   const skip=splash.querySelector('button');if(skip)skip.tabIndex=-1;
-   setTimeout(()=>{splash.hidden=true},motion.matches?0:900);
+   if(skip)skip.tabIndex=-1;
+   fadeTimer=setTimeout(()=>{splash.hidden=true},motion.matches?0:900);
    schedule()
   }
-  function hold(){if(splashDone)return;clearTimeout(holdTimer);holdTimer=setTimeout(finishSplash,2700)}
-  const image=splash.querySelector('img');
-  splash.addEventListener('click',finishSplash);
+  function hold(){
+   if(splashDone||document.hidden)return;
+   clearTimeout(holdTimer);
+   holdTimer=setTimeout(finishSplash,3500);
+  }
+  function waitForSplash(){
+   if(splashDone||document.hidden)return;
+   clearTimeout(safetyTimer);
+   safetyTimer=setTimeout(finishSplash,8000);
+   if(image&&image.complete&&image.naturalWidth>0)hold();
+   else if(!image||(image.complete&&image.naturalWidth===0))finishSplash();
+  }
+  function startSplash(){
+   clearSplashTimers();stop();splashDone=false;
+   splash.hidden=false;splash.classList.remove('is-leaving');
+   splash.removeAttribute('aria-hidden');if(skip)skip.tabIndex=0;
+   show(0);
+   waitForSplash();
+  }
+  if(skip)skip.addEventListener('click',finishSplash);
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!splashDone)finishSplash()});
-  if(image.complete&&image.naturalWidth>0)hold();
-  else{image.addEventListener('load',hold,{once:true});image.addEventListener('error',finishSplash,{once:true})}
-  safetyTimer=setTimeout(finishSplash,6500);
+  if(image){
+   image.addEventListener('load',hold);
+   image.addEventListener('error',finishSplash);
+  }
+  // The back-forward cache preserves the previously hidden splash. Replay on return.
+  window.addEventListener('pageshow',e=>{if(e.persisted)startSplash()});
+  window.addEventListener('pagehide',()=>{clearSplashTimers();stop()});
   prev.addEventListener('click',()=>show(current-1));next.addEventListener('click',()=>show(current+1));
   dots.forEach((b,i)=>b.addEventListener('click',()=>show(i)));
   play.addEventListener('click',()=>{paused=!paused;syncPlay()});
@@ -46,8 +70,14 @@
   carousel.addEventListener('touchend',e=>{if(!touch)return;touch=false;let dx=e.changedTouches[0].screenX-startX,dy=e.changedTouches[0].screenY-startY;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.3){swiped=true;show(current+(dx<0?1:-1));setTimeout(()=>{swiped=false},300)}},{passive:true});
   carousel.addEventListener('touchcancel',()=>{touch=false},{passive:true});
   carousel.addEventListener('click',e=>{if(swiped&&e.target.closest('.home-slide')){e.preventDefault();e.stopPropagation();swiped=false}},true);
-  document.addEventListener('visibilitychange',()=>{if(!document.hidden)schedule()});
-  syncPlay();show(0)
+  document.addEventListener('visibilitychange',()=>{
+   if(document.hidden){
+    stop();
+    if(!splashDone){clearTimeout(holdTimer);clearTimeout(safetyTimer)}
+   }else if(!splashDone){waitForSplash()}
+   else{schedule()}
+  });
+  syncPlay();startSplash()
  }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init()
 })();
