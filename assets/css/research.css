@@ -1,0 +1,57 @@
+/* 草本研究長頁：延續正式網站 CIS 與既有導覽，不影響其他頁面。 */
+.research-page .research-section{padding:70px 0}
+.research-hero{background:linear-gradient(112deg,#edf8f9 0%,#d6edf0 65%,#c3e5eb 100%);padding:55px 0}
+.research-hero-grid{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:38px;align-items:center}
+.research-hero-copy h1{font-size:clamp(2.5rem,4.4vw,4.15rem);letter-spacing:.085em;color:var(--deep);margin-bottom:12px}
+.research-tagline{font:650 clamp(1.25rem,2.5vw,1.9rem)/1.5 var(--serif);letter-spacing:.1em;color:var(--teal);margin-bottom:14px}
+.research-hero-copy p:not(.research-tagline){font-size:1.03rem;line-height:1.95;max-width:490px}
+.research-hero-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.research-hero-art,.research-figure{margin:0;min-width:0;border-radius:7px;overflow:hidden;box-shadow:var(--shadow)}
+.research-hero-art img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.research-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:46px}
+.research-figure img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+.research-copy h2{margin-bottom:18px;line-height:1.42}
+.research-copy p{font-size:1.02rem;line-height:1.95}
+.research-copy p+p{margin-top:15px}
+.research-heading{max-width:920px;margin:0 0 30px}
+.research-heading h2{margin-bottom:10px}
+.research-heading p{font-size:1.02rem;line-height:1.9}
+.research-plant-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.research-plant{border:1px solid var(--line);border-radius:7px;overflow:hidden;background:#fff;box-shadow:0 8px 24px #2b596b0b}
+.research-plant img{aspect-ratio:2/1;object-fit:cover;width:100%}
+.plant-copy{padding:24px 26px 25px}
+.plant-copy h3,.technology-grid h3,.quality-grid h3{font-family:var(--serif);font-size:1.42rem;margin-bottom:10px}
+.plant-copy p{font-size:.98rem;line-height:1.85}
+.plant-example{margin-top:11px;color:var(--teal);font-weight:650;font-size:.91rem!important}
+.research-source{font-size:.83rem!important;margin-top:20px!important;color:var(--teal)}
+.research-source a{text-decoration:underline;text-underline-offset:4px}
+.research-technology{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:30px;align-items:center}
+.technology-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.technology-grid article,.quality-grid article{border:1px solid var(--line);border-radius:6px;background:#fff;padding:21px 23px}
+.technology-grid h3{font-size:1.2rem}
+.technology-grid p,.quality-grid p{font-size:.95rem;line-height:1.85}
+.research-image-note{margin-top:16px;color:var(--muted);font-size:.84rem}
+.research-applications{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.research-app{display:grid;grid-template-columns:40% minmax(0,1fr);align-items:center;border-radius:7px;overflow:hidden;border:1px solid var(--line);background:white;box-shadow:var(--shadow)}
+.research-app-picture{height:100%;min-height:264px;padding:22px 15px;display:flex;justify-content:center;align-items:center}
+.research-app-picture.q10{background:linear-gradient(130deg,#eeeaf4,#f9f8fc)}
+.research-app-picture.spray{background:linear-gradient(130deg,#e7f3e8,#f5faf7)}
+.research-app-picture img{width:100%;max-height:240px;object-fit:contain}
+.research-app-copy{padding:22px}
+.research-app-copy h3{font-family:var(--serif);font-size:1.35rem;margin-bottom:7px}
+.research-app-copy p{font-size:.92rem;line-height:1.8}
+.research-app-copy .btn{margin-top:16px}
+.quality-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.research-page .callout .wrap{gap:20px}
+@media(max-width:1000px){.research-hero-grid,.research-split{gap:26px}.research-technology{gap:20px}.research-app{grid-template-columns:1fr}.research-app-picture{min-height:210px;height:210px}.research-app-picture img{max-height:180px}.quality-grid{gap:12px}.quality-grid article{padding:17px}}
+@media(max-width:720px){.research-page .research-section{padding:45px 0}.research-hero{padding:30px 0}.research-hero-grid,.research-split,.research-technology{grid-template-columns:1fr;gap:24px}.research-hero-copy h1{font-size:2.45rem}.research-hero-art img{aspect-ratio:16/10}.research-split.reverse .research-figure{grid-row:1}.research-copy h2{margin-bottom:13px}.research-copy p{font-size:.98rem}.research-heading{margin-bottom:22px}.research-plant-grid,.research-applications{grid-template-columns:1fr;gap:17px}.plant-copy{padding:20px}.research-plant img{aspect-ratio:16/9}.technology-grid{gap:11px}.technology-grid article{padding:15px}.technology-grid h3{font-size:1.12rem}.quality-grid{grid-template-columns:1fr}.research-app{grid-template-columns:1fr}.research-app-picture{height:250px}.research-app-picture img{max-height:215px}.research-app-copy{padding:20px}.research-hero-links .btn{padding:11px 16px}}
+@media(max-width:390px){.technology-grid{grid-template-columns:1fr}.research-hero-links{gap:8px}.research-hero-links .btn{padding:11px 13px}}
+.research-hero-art img,.research-figure img{aspect-ratio:auto;height:auto;object-fit:contain}
+.research-plant img{aspect-ratio:3/2;object-fit:cover}
+@media(max-width:720px){.research-hero-art img,.research-figure img{aspect-ratio:auto;height:auto}.research-plant img{aspect-ratio:3/2}}
+
+/* 共用品牌尺寸：與已確認的關於公司、產品介紹一致。 */
+.brand.brand-full img{width:220px;height:auto;object-fit:contain}
+.site-footer .brand.brand-full img{width:220px;height:auto;padding:8px 12px;background:#fff;box-shadow:none}
+@media(max-width:1120px){.brand.brand-full img{width:190px}}
+@media(max-width:620px){.brand.brand-full img{width:clamp(134px,41vw,181px)}.site-footer .brand.brand-full img{width:205px}}

@@ -1,0 +1,15 @@
+/* Uses the original shared CIS tokens and layout components from site.css. */
+.brand.brand-full img{width:220px;height:auto;object-fit:contain}
+.site-footer .brand.brand-full img{width:220px;padding:8px 12px;background:#fff;box-shadow:none}
+.about-cis .cis-detail{display:grid;gap:12px;margin-top:25px}
+.about-cis .cis-detail div{border-top:1px solid var(--line);padding:13px 0 0}
+.about-cis .cis-detail dt{color:var(--deep);font-weight:700}
+.about-cis .cis-detail dd{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+.about-cis .logo-panel{border:1px solid var(--line);background:#fff;border-radius:7px;padding:38px 32px;box-shadow:var(--shadow)}
+.about-cis .logo-panel img{width:min(100%,450px);height:auto;margin-inline:auto;box-shadow:none;border-radius:0}
+@media(max-width:1120px){.brand.brand-full img{width:190px}}
+@media(max-width:620px){.brand.brand-full img{width:clamp(134px,41vw,181px)}.site-footer .brand.brand-full img{width:205px}.about-cis .logo-panel{padding:28px 20px}.about-cis .cis-detail{margin-top:16px}}
+
+.split .about-intro-title{font-size:clamp(1.65rem,3vw,2.65rem);color:var(--deep);margin:0 0 18px}
+.about-brand-spirit{padding-bottom:12px}
+@media(max-width:620px){.about-brand-spirit{padding-bottom:0}}

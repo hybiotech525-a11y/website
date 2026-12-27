@@ -1,0 +1,85 @@
+/* 鴻蘊生技合作長頁，沿用其餘正式頁面的 CIS。 */
+.brand.brand-full img{width:220px;height:auto;object-fit:contain}
+.site-footer .brand.brand-full img{width:220px;height:auto;padding:8px 12px;background:#fff;box-shadow:none}
+@media(max-width:1120px){.brand.brand-full img{width:190px}}
+@media(max-width:620px){.brand.brand-full img{width:clamp(134px,41vw,181px)}.site-footer .brand.brand-full img{width:205px}}
+.coop-page .section{padding:70px 0}
+.coop-hero{padding:55px 0;background:linear-gradient(112deg,#eaf7f8,#d3edf0 60%,#bfe4ea)}
+.coop-hero-grid{display:grid;grid-template-columns:minmax(0,.87fr) minmax(0,1.13fr);gap:38px;align-items:center}
+.coop-hero-copy h1{font-size:clamp(2.4rem,4.25vw,4rem);letter-spacing:.065em;color:var(--deep);margin-bottom:12px;line-height:1.4}
+.coop-tagline{font:650 clamp(1.22rem,2.4vw,1.75rem)/1.5 var(--serif);letter-spacing:.06em;color:var(--teal);margin-bottom:15px}
+.coop-hero-copy p:not(.coop-tagline){font-size:1.02rem;line-height:1.95}
+.coop-hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.coop-hero-art,.coop-mode-image{margin:0;min-width:0;border-radius:7px;overflow:hidden;box-shadow:var(--shadow)}
+.coop-hero-art img,.coop-mode-image img{display:block;width:100%;height:auto}
+.coop-jump-wrap{background:#fff;border-bottom:1px solid var(--line)}
+.coop-jump{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding-block:20px;gap:14px}
+.coop-jump a{display:block;text-align:center;background:var(--ice);border:1px solid var(--line);border-radius:5px;padding:17px 12px;transition:background .2s,border-color .2s}
+.coop-jump a:hover,.coop-jump a:focus-visible{background:var(--pale);border-color:var(--teal)}
+.coop-jump strong{font-family:var(--serif);font-size:1.22rem;display:block;color:var(--deep)}
+.coop-jump span{color:var(--muted);display:block;font-size:.88rem;margin-top:3px}
+.coop-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.coop-mode-copy h2{margin-bottom:9px;line-height:1.4}
+.mode-tagline{font:650 1.15rem/1.65 var(--serif);color:var(--teal);margin-bottom:13px}
+.coop-mode-copy p:not(.mode-tagline){font-size:.98rem;line-height:1.9}
+.coop-mode-copy p+p{margin-top:12px}
+.mode-audience{margin:19px 0 20px}
+.mode-audience h3{font-family:var(--serif);font-size:1.16rem;margin-bottom:6px}
+.coop-bullets{margin:0;padding-left:1.2em;color:var(--muted);line-height:1.85;font-size:.96rem}
+.coop-bullets li+li{margin-top:3px}
+.coop-subhead{font-family:var(--serif);font-size:1.5rem;margin:34px 0 16px;letter-spacing:.025em}
+.coop-cards,.coop-tiers,.coop-comparison{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.coop-card,.coop-tiers article,.coop-pair article,.coop-comparison article{background:#fff;border:1px solid var(--line);border-radius:7px;padding:23px;box-shadow:0 10px 24px #284f570a}
+.coop-card h3,.coop-tiers h3,.coop-pair h3,.coop-comparison h3{font-family:var(--serif);font-size:1.29rem;margin-bottom:10px;line-height:1.45}
+.coop-card p,.coop-tiers p,.coop-pair p,.coop-comparison dd{font-size:.96rem;line-height:1.85}
+.coop-tiers article{border-top:3px solid #79b9c1}
+.coop-tiers .tier-highlight{font-size:.94rem;color:var(--teal);font-weight:700;margin-bottom:8px}
+.coop-note{margin-top:15px;font-size:.87rem;color:var(--muted)}
+.coop-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.coop-heading{max-width:900px;margin-bottom:29px}
+.coop-heading h2{margin-bottom:10px}
+.coop-heading p{line-height:1.9;font-size:1.02rem}
+.coop-comparison article{display:flex;flex-direction:column}
+.coop-comparison h3{color:var(--deep);margin-bottom:15px}
+.coop-comparison dl{margin:0 0 23px}
+.coop-comparison dl>div{border-top:1px solid var(--line);padding:11px 0}
+.coop-comparison dt{font-size:.84rem;font-weight:700;color:var(--teal)}
+.coop-comparison dd{margin:1px 0 0;color:var(--ink)}
+.coop-comparison .btn{align-self:start;margin-top:auto}
+.coop-products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.coop-products article{display:grid;grid-template-columns:40% minmax(0,1fr);border:1px solid var(--line);border-radius:7px;background:#fff;overflow:hidden;align-items:center;box-shadow:var(--shadow)}
+.coop-product-art{height:100%;min-height:260px;padding:20px 14px;display:grid;place-items:center}
+.coop-product-art.q10{background:linear-gradient(130deg,#eae4f3,#f8f6fb)}
+.coop-product-art.spray{background:linear-gradient(130deg,#e5f0e4,#f8fbf7)}
+.coop-product-art img{max-height:235px;width:100%;object-fit:contain}
+.coop-product-copy{padding:23px}
+.coop-product-copy h3{font-family:var(--serif);font-size:1.36rem;margin-bottom:8px}
+.coop-product-copy p{font-size:.95rem;line-height:1.8}
+.coop-product-copy .btn{margin-top:16px}
+.coop-process{counter-reset:step;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.coop-process li{counter-increment:step;padding:24px 19px 23px;background:var(--ice);border:1px solid var(--line);border-radius:6px}
+.coop-process li::before{content:counter(step);display:grid;place-items:center;background:var(--teal);color:#fff;width:42px;height:42px;border-radius:50%;font-size:1.25rem;font-weight:650;margin-bottom:15px}
+.coop-process h3{font:650 1.2rem/1.4 var(--serif);margin-bottom:8px}
+.coop-process p{font-size:.94rem;line-height:1.8}
+.coop-terms{background:#fff;border:1px solid var(--line);border-radius:6px;padding:24px 28px}
+.coop-terms ul{padding-left:1.25em;margin:0;color:var(--muted)}
+.coop-terms li{margin:6px 0;line-height:1.9}
+.coop-apply{background:linear-gradient(110deg,#287c8a,#225b66);padding:44px 0;color:#fff}
+.coop-apply .wrap{display:flex;justify-content:space-between;align-items:center;gap:25px}
+.coop-apply h2{color:#fff;font-family:var(--serif);margin-bottom:8px}
+.coop-apply p{color:#e4f5f6}
+.coop-contact{display:flex;flex-wrap:wrap;gap:14px;margin-top:12px;font-size:.94rem;color:#e4f5f6}
+.coop-contact a{text-decoration:underline;text-underline-offset:3px}
+.coop-apply .actions{flex-shrink:0;margin:0}
+@media(max-width:1000px){.coop-hero-grid,.coop-split{gap:25px}.coop-card,.coop-tiers article,.coop-comparison article{padding:18px}.coop-products article{grid-template-columns:1fr}.coop-product-art{height:220px;min-height:220px}.coop-product-art img{max-height:190px}.coop-apply .wrap{align-items:flex-start;flex-direction:column}.coop-apply .actions{flex-shrink:1}}
+@media(max-width:720px){.coop-page .section{padding:43px 0}.coop-hero{padding:28px 0}.coop-hero-grid,.coop-split{grid-template-columns:1fr;gap:22px}.coop-hero-copy h1{font-size:2.4rem}.coop-split.reverse .coop-mode-image{grid-row:1}.coop-jump{grid-template-columns:1fr;gap:9px;padding-block:15px}.coop-jump a{text-align:left;padding:11px 16px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.coop-jump strong{font-size:1.08rem}.coop-jump span{font-size:.85rem;margin:0}.coop-cards,.coop-tiers,.coop-pair,.coop-comparison,.coop-products{grid-template-columns:1fr;gap:13px}.coop-subhead{font-size:1.38rem;margin-top:27px}.coop-heading{margin-bottom:21px}.coop-process{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.coop-process li{padding:18px 15px}.coop-terms{padding:19px}.coop-apply{padding:32px 0}.coop-product-art{height:230px}.coop-mode-copy .btn{white-space:normal}}
+@media(max-width:390px){.coop-process{grid-template-columns:1fr}.coop-hero-actions{gap:8px}.coop-hero-actions .btn{padding:11px 15px}}
+
+/* 合作情境長幅畫，各段圖片獨立且完整顯示，不裁去人物。 */
+.coop-mode .coop-split{grid-template-columns:1fr;gap:28px}
+.coop-mode .coop-mode-image{grid-row:1}
+.coop-mode .coop-mode-copy{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(0,1fr);column-gap:38px;align-content:start}
+.coop-mode-copy h2,.coop-mode-copy .mode-tagline,.coop-mode-copy>p{grid-column:1}
+.coop-mode-copy .mode-audience{grid-column:2;grid-row:1 / span 4;align-self:center;margin:0;padding:20px 22px;background:#ffffff9c;border:1px solid var(--line);border-radius:6px}
+.coop-mode-copy>.btn{grid-column:2;justify-self:start;align-self:start;margin-top:10px}
+@media(max-width:720px){.coop-mode .coop-split{gap:20px}.coop-mode .coop-mode-copy{display:block}.coop-mode-copy .mode-audience{margin:17px 0 6px;padding:16px}.coop-mode-copy>.btn{margin-top:12px}}

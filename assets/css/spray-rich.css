@@ -1,0 +1,77 @@
+/* Spray long product detail only; original shared CIS layout remains unchanged. */
+.spray-rich .section{padding-block:64px}
+.spray-rich .product-detail-intro{padding-top:48px;padding-bottom:48px}
+.spray-rich .rich-heading{margin-bottom:28px}
+.spray-rich .rich-heading h2{margin-bottom:12px}
+.spray-rich .rich-heading p{max-width:850px;line-height:1.9}
+.spray-rich .long-graphic-section{padding:34px 0 50px;background:var(--ice)}
+.spray-rich .long-graphic{margin:0 auto;width:min(100%,880px);border-radius:7px;overflow:hidden;box-shadow:var(--shadow);background:white}
+.spray-rich .long-graphic img{width:100%;height:auto}
+.spray-rich .rich-story{width:min(960px,100%);margin:auto;text-align:center}
+.spray-rich .rich-story h2{margin-bottom:17px}
+.spray-rich .rich-story p{font-size:1.05rem;line-height:1.95;max-width:800px;margin:auto}
+.spray-rich .split>img{aspect-ratio:3/2;object-fit:cover}
+.spray-rich .rich-story .story-kicker{color:var(--teal);font-size:1rem;font-weight:650;margin-bottom:10px}
+.spray-rich .feature-cards .basic-card{display:flex;flex-direction:column;gap:10px}
+.spray-rich .feature-cards h3{font-family:var(--serif);font-size:1.45rem;margin:0}
+.spray-rich .feature-cards p{margin:0;font-size:.98rem}
+.spray-rich .audience-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.spray-rich .audience-visual{height:auto;width:100%;aspect-ratio:3/2;object-fit:cover}
+.spray-rich .audience-product{display:flex;align-items:center;justify-content:center;aspect-ratio:3/2;background:#dff1f2;padding:16px}
+.spray-rich .audience-product img{width:100%;height:100%;object-fit:contain}
+.spray-rich .audience-grid .herb-card h3{font-family:var(--serif);font-size:1.25rem}
+.spray-rich .audience-guidance{margin-top:18px;color:var(--muted);font-size:.92rem}
+.spray-rich .formula-map{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.spray-rich .formula-node{border:1px solid var(--line);border-radius:7px;background:#fff;padding:25px 22px;text-align:left}
+.spray-rich .formula-node h3{font-family:var(--serif);font-size:1.45rem;margin-bottom:12px}
+.spray-rich .formula-node ul{margin:0;padding-left:1.15em;color:var(--muted)}
+.spray-rich .formula-node li+li{margin-top:4px}
+.spray-rich .ingredients{display:grid;gap:34px}
+.spray-rich .ingredient-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:38px;align-items:center;padding-bottom:34px;border-bottom:1px solid var(--line)}
+.spray-rich .ingredient-row:last-child{padding-bottom:0;border-bottom:none}
+.spray-rich .ingredient-row:nth-child(even) .ingredient-art{grid-column:2;grid-row:1}
+.spray-rich .ingredient-row:nth-child(even) .ingredient-copy{grid-column:1;grid-row:1}
+.spray-rich .ingredient-art{margin:0}
+.spray-rich .ingredient-art img{aspect-ratio:3/2;object-fit:cover;width:100%;border-radius:7px;box-shadow:var(--shadow)}
+.spray-rich .ingredient-copy h3{font-family:var(--serif);font-size:clamp(1.5rem,2.6vw,2rem);margin:0 0 10px;letter-spacing:.03em}
+.spray-rich .ingredient-copy p{margin:0 0 10px}
+.spray-rich .ingredient-copy .label-line{font-size:.91rem;color:var(--teal);font-weight:650;margin-bottom:8px}
+.spray-rich .ingredient-copy p:last-child{margin-bottom:0}
+.spray-rich .ingredient-note{font-size:.86rem;color:var(--muted);margin-top:26px}
+.spray-rich .packaging-image{margin:0;background:linear-gradient(140deg,#e3f1f5,#e4f1de);border-radius:7px;padding:24px;display:grid;place-items:center;min-height:250px}
+.spray-rich .packaging-image img{max-height:385px;width:100%;object-fit:contain}
+.spray-rich .care-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.spray-rich .care-card{padding:26px;background:#fff;border-radius:7px;border:1px solid var(--line)}
+.spray-rich .care-card h3{font-family:var(--serif);font-size:1.25rem;margin-bottom:12px}
+.spray-rich .care-card ul{padding-left:1.3em;margin:9px 0 0;color:var(--muted)}
+.spray-rich .care-card li{margin:8px 0}
+.spray-rich .full-info{max-width:980px;margin:auto}
+.spray-rich .full-info .data-list div{grid-template-columns:140px minmax(0,1fr)}
+.spray-rich .full-info .data-list dd{overflow-wrap:anywhere}
+.spray-rich .safety-link{font-size:.84rem;color:var(--teal);text-decoration:underline}
+.spray-rich .callout .wrap{gap:16px}
+@media(max-width:900px){
+ .spray-rich .ingredient-row{gap:25px}
+ .spray-rich .formula-node{padding:20px 15px}
+ .spray-rich .audience-grid{gap:14px}
+}
+@media(max-width:620px){
+ .spray-rich .section{padding-block:40px}
+ .spray-rich .product-detail-intro{padding-top:28px;padding-bottom:35px}
+ .spray-rich .long-graphic-section{padding-block:24px 34px}
+ .spray-rich .rich-story{text-align:left}
+ .spray-rich .rich-story p{font-size:.98rem}
+ .spray-rich .audience-grid,.spray-rich .formula-map,.spray-rich .care-grid{grid-template-columns:1fr;gap:14px}
+ .spray-rich .ingredient-row{grid-template-columns:1fr;gap:17px;padding-bottom:26px}
+ .spray-rich .ingredient-row:nth-child(even) .ingredient-art,.spray-rich .ingredient-row:nth-child(even) .ingredient-copy{grid-column:auto;grid-row:auto}
+ .spray-rich .ingredients{gap:25px}
+ .spray-rich .ingredient-copy h3{font-size:1.5rem}
+ .spray-rich .rich-heading{margin-bottom:20px}
+ .spray-rich .long-graphic{border-radius:4px}
+ .spray-rich .full-info .data-list div{grid-template-columns:85px minmax(0,1fr)}
+ .spray-rich .care-card{padding:22px}
+ .spray-rich .audience-visual,.spray-rich .audience-product{aspect-ratio:16/9}
+}
+.spray-rich .ingredient-art img,.spray-rich .split>img{object-position:center}
+.spray-rich .long-graphic{background:#edf8f5}
+.spray-rich .ingredient-art img{aspect-ratio:2.2;object-fit:cover}

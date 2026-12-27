@@ -1,0 +1,30 @@
+.product-detail-intro{padding-top:48px;padding-bottom:48px}
+.product-detail-intro .crumb{margin-bottom:18px}
+.product-detail-intro .detail-grid{align-items:center;gap:48px}
+.product-detail-intro .detail-media{display:flex;align-items:center;justify-content:center;aspect-ratio:1.1;overflow:hidden;padding:26px 28px;background-size:cover;background-position:center}
+.product-detail-intro .detail-media.q10{background-image:linear-gradient(0deg,#f3edf24a,#f8f6ef78),url('../images/q10-product-landscape.webp');background-position:70% 50%}
+.product-detail-intro .detail-media.spray{background-image:linear-gradient(0deg,#eaf7ef50,#effaf6a0),url('../images/spray-product-landscape.webp');background-position:30% 50%}
+.product-detail-intro .detail-media>img{height:100%;width:100%;max-height:none;object-fit:contain;filter:drop-shadow(0 10px 8px #293c392a)}
+.product-detail-intro .detail-copy h1{font-size:clamp(2rem,4vw,3.5rem);color:var(--deep);letter-spacing:.04em;margin-bottom:12px}
+.product-detail-intro .detail-copy .intro-lead{font-size:1.05rem;margin-top:12px}
+.product-detail-intro .product-type{font-weight:650;letter-spacing:.08em;color:var(--teal);margin-bottom:6px}
+.product-detail-intro .detail-copy .price{margin-top:22px}
+.product-detail-intro .spec-summary{margin:20px 0 0}
+.product-detail .section-heading{margin-bottom:28px}
+.product-detail .formula-cards .basic-card p:last-child{margin-bottom:0}
+.product-detail .formula-cards ul{padding-left:1.3em;margin:8px 0 0;color:var(--muted);line-height:1.85}
+.product-detail .formula-cards li+li{margin-top:6px}
+.product-detail .ingredient-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.product-detail .ingredient-grid .herb-card img{aspect-ratio:1;object-fit:cover}
+.product-detail .info-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:38px;align-items:start}
+.product-detail .label-visual{margin:0;min-width:0}
+.product-detail .label-visual img{width:100%;max-height:610px;object-fit:contain;border-radius:7px;background:var(--ice)}
+.product-detail .label-visual figcaption{margin-top:10px;text-align:center;color:var(--muted);font-size:.85rem}
+.product-detail .data-list{margin-top:0}
+.product-detail .data-list div{grid-template-columns:100px minmax(0,1fr)}
+.product-detail .data-list dd{overflow-wrap:anywhere}
+.product-detail .product-note{margin-top:20px;font-size:.93rem;line-height:1.85}
+.product-detail .product-end{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.product-detail .product-end .actions{margin:0}
+@media(max-width:900px){.product-detail-intro .detail-grid{gap:25px}.product-detail-intro .detail-media{padding:16px}.product-detail .info-grid{gap:22px}}
+@media(max-width:620px){.product-detail-intro{padding-top:28px;padding-bottom:35px}.product-detail-intro .detail-grid{grid-template-columns:1fr;gap:24px}.product-detail-intro .detail-media{aspect-ratio:1.18;min-height:0;padding:12px}.product-detail-intro .detail-copy h1{font-size:2rem}.product-detail .ingredient-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.product-detail .info-grid{grid-template-columns:1fr;gap:22px}.product-detail .data-list div{grid-template-columns:88px 1fr}.product-detail .label-visual img{max-height:430px}.product-detail .product-end{display:block}.product-detail .product-end .actions{margin-top:18px}}

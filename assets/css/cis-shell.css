@@ -1,0 +1,13 @@
+/* Shared CIS shell for all canonical pages; content-specific styles remain intact. */
+.brand.brand-full img{width:220px;height:auto;object-fit:contain}
+.site-footer .brand.brand-full img{width:220px;height:auto;padding:8px 12px;background:white;box-shadow:none}
+.site-footer .social-footer{display:flex;flex-wrap:wrap;gap:8px 13px;margin-top:12px}
+.site-footer .social-footer a{color:#dceff2;line-height:1.45;white-space:nowrap}
+@media(max-width:1120px){.brand.brand-full img{width:190px}}
+@media(min-width:901px) and (max-width:1020px){
+ .mobile-toggle{display:block}.site-header .header-inner{min-height:73px}
+ .nav{display:none;position:absolute;top:100%;left:0;right:0;max-height:80vh;overflow-y:auto;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:12px 24px 20px;align-items:stretch;flex-direction:column;gap:0}
+ .nav.open{display:flex}.nav>a,.nav-group>button{font-size:1rem;padding:13px 0;width:100%;text-align:left;border-bottom:1px solid var(--line)}.nav>a[aria-current=page]:after{display:none}
+ .dropdown{position:static;min-width:0;box-shadow:none;border:0;display:grid;padding:0 0 0 12px;background:var(--ice);border-radius:0}.nav-group:not(.open) .dropdown{display:none}
+}
+@media(max-width:620px){.brand.brand-full img{width:clamp(134px,41vw,181px)}.site-footer .brand.brand-full img{width:205px}}
