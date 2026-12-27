@@ -83,3 +83,6 @@
 .coop-mode-copy .mode-audience{grid-column:2;grid-row:1 / span 4;align-self:center;margin:0;padding:20px 22px;background:#ffffff9c;border:1px solid var(--line);border-radius:6px}
 .coop-mode-copy>.btn{grid-column:2;justify-self:start;align-self:start;margin-top:10px}
 @media(max-width:720px){.coop-mode .coop-split{gap:20px}.coop-mode .coop-mode-copy{display:block}.coop-mode-copy .mode-audience{margin:17px 0 6px;padding:16px}.coop-mode-copy>.btn{margin-top:12px}}
+
+/* 個人代銷／團購分潤：新版獨立插畫，原始比例顯示，避免舊版 HTML 尺寸造成壓縮。 */
+#reseller .coop-mode-image img,#affiliate .coop-mode-image img{display:block;width:100%;height:auto;aspect-ratio:auto 1672 / 941;object-fit:contain;max-height:none}
