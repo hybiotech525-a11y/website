@@ -4,7 +4,7 @@ html{scroll-padding-top:calc(var(--site-header-height) + 14px)}
 .site-header{position:sticky;top:0;z-index:30;background:var(--nav-light);box-shadow:0 1px 8px #1f54651a}
 .brand-top{height:var(--logo-row-height);display:grid;place-items:center;position:relative;background:linear-gradient(180deg,#fcfefe,#e9f5f6);border-bottom:1px solid #c6e0e3}
 .site-header .brand-top .brand{display:flex;align-items:center;justify-content:center;padding:0;max-width:calc(100% - 120px)}
-.site-header .brand-top .brand img{display:block;width:220px;height:auto;max-height:64px;object-fit:contain}
+.site-header .brand-top .brand img{display:block;width:185px;height:auto;max-height:64px;object-fit:contain}
 .site-header .nav-band{background:var(--nav-teal);border-bottom:1px solid #87c3c8}
 .site-header .nav-band .nav{display:flex;position:relative;inset:auto;min-height:var(--nav-row-height);width:min(1280px,100%);margin:auto;padding:0 16px;justify-content:center;align-items:center;gap:clamp(17px,2.3vw,44px);box-shadow:none;border:0;background:transparent;overflow:visible}
 .site-header .nav-band .nav>a,.site-header .nav-band .nav-group>button{display:flex;align-items:center;justify-content:center;color:#f5ffff;font-size:15px;letter-spacing:.035em;font-weight:570;white-space:nowrap;min-height:var(--nav-row-height);padding:0 1px;border:0;background:none}
@@ -39,16 +39,8 @@ html{scroll-padding-top:calc(var(--site-header-height) + 14px)}
 @media(max-width:900px){
  :root{--logo-row-height:68px;--nav-row-height:0px}
  .site-header .nav-band{display:none}
- .site-header .brand-top .brand img{width:184px;max-height:54px}
+ .site-header .brand-top .brand img{width:150px;max-height:54px}
  .site-menu>summary{width:56px}
  .site-footer .brand.brand-full img{width:205px}
 }
-@media(max-width:360px){.site-header .brand-top .brand img{width:165px}.site-menu>summary{width:48px}}
-/* Parent labels are navigable; the separate chevron expands its submenu. */
-.site-header .nav-band .nav-group{display:flex;align-items:center}
-.site-header .nav-band .nav-parent{display:flex;align-items:center;min-height:var(--nav-row-height);color:#f5ffff;font-size:15px;font-weight:570;letter-spacing:.035em;white-space:nowrap}
-.site-header .nav-band .nav-group.active .nav-parent,.site-header .nav-band .nav-parent:hover{color:#b4eff1}
-.site-header .nav-band .nav-group>button.nav-toggle{min-width:18px;padding:0 3px;letter-spacing:0}
-.site-header .nav-band .nav-group>button.nav-toggle:after{content:"⌄";margin-left:0;font-size:13px}
-.drawer-group>summary>a{display:block;flex:1;min-width:0;padding-right:18px;color:inherit}
-.drawer-group>summary:after{min-width:24px;text-align:center}
+@media(max-width:360px){.site-menu>summary{width:48px}}
