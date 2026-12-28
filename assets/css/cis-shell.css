@@ -44,3 +44,11 @@ html{scroll-padding-top:calc(var(--site-header-height) + 14px)}
  .site-footer .brand.brand-full img{width:205px}
 }
 @media(max-width:360px){.site-menu>summary{width:48px}}
+/* Parent labels are navigable; the separate chevron expands its submenu. */
+.site-header .nav-band .nav-group{display:flex;align-items:center}
+.site-header .nav-band .nav-parent{display:flex;align-items:center;min-height:var(--nav-row-height);color:#f5ffff;font-size:15px;font-weight:570;letter-spacing:.035em;white-space:nowrap}
+.site-header .nav-band .nav-group.active .nav-parent,.site-header .nav-band .nav-parent:hover{color:#b4eff1}
+.site-header .nav-band .nav-group>button.nav-toggle{min-width:18px;padding:0 3px;letter-spacing:0}
+.site-header .nav-band .nav-group>button.nav-toggle:after{content:"⌄";margin-left:0;font-size:13px}
+.drawer-group>summary>a{display:block;flex:1;min-width:0;padding-right:18px;color:inherit}
+.drawer-group>summary:after{min-width:24px;text-align:center}
