@@ -53,6 +53,14 @@ html:not(.home-js) .carousel-arrow{display:none}
  .splash-screen{--home-splash:url("assets/images/home/splash-mobile.webp")}
  .home-footer{font-size:13px}
 }
+/* Desktop-only full-bleed display. Image files and mobile layout are unchanged. */
+@media(min-width:901px){
+ .home-slide img{object-fit:fill;object-position:center}
+ .splash-screen{overflow:hidden}
+ .splash-screen picture{width:100%;height:100%}
+ .splash-screen img{width:100%;height:100%;max-height:none;object-fit:fill;object-position:center}
+ .splash-screen::before{display:none}
+}
 /* These are opacity-only animations, without sliding, zooming or flashing.
    Retain the requested fades even if shared site.css disables transitions. */
 
